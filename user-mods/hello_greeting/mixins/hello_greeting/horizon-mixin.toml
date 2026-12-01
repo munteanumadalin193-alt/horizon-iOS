@@ -1,0 +1,6 @@
+[mod]
+id = "hello_greeting"
+version = "0.1.0"
+
+[api]
+path = "api"
